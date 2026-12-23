@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "terms": [
+    {
+      "id": "visual-hierarchy",
+      "en": "Visual Hierarchy",
+      "zh": "视觉层级",
+      "category": "设计原则",
+      "aliases": [
+        "信息视觉优先级"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "利用大小、字重、颜色、位置与分组引导视线，使首要信息先被识别。"
+    },
+    {
+      "id": "negative-space",
+      "en": "Negative Space / White Space",
+      "zh": "负空间／留白",
+      "category": "设计原则",
+      "aliases": [
+        "whitespace",
+        "white space",
+        "留白"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "元素周围与之间有意保留的空间；不要求白色，是版面结构的一部分。"
+    },
+    {
+      "id": "modular-grid",
+      "en": "Modular Grid",
+      "zh": "模块化网格",
+      "category": "布局方法",
+      "aliases": [
+        "grid system",
+        "模块网格"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "由重复行、列和间隔构成的对齐体系，多个模块可跨格组合。"
+    },
+    {
+      "id": "contrast",
+      "en": "Contrast",
+      "zh": "对比",
+      "category": "设计原则／可访问性约束",
+      "aliases": [
+        "visual contrast",
+        "颜色对比"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "通过色彩、亮度、尺寸、形状等差异区分元素；文本亮度对比度可量化。"
+    },
+    {
+      "id": "minimalism",
+      "en": "Minimalism / Minimalist Design",
+      "zh": "极简主义／极简设计",
+      "category": "设计风格与信息策略",
+      "aliases": [
+        "minimalist",
+        "极简风"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "通过取舍保留任务必需内容、限制装饰和视觉噪声，强调清晰与秩序。"
+    },
+    {
+      "id": "flat-design",
+      "en": "Flat Design",
+      "zh": "扁平化设计",
+      "category": "视觉风格",
+      "aliases": [
+        "flat UI",
+        "扁平风"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "减少拟物、纹理、强高光和立体效果，更多使用纯色、清晰几何与文字。"
+    },
+    {
+      "id": "gradient",
+      "en": "Gradient",
+      "zh": "渐变",
+      "category": "视觉技法／CSS 图像类型",
+      "aliases": [
+        "linear gradient",
+        "radial gradient",
+        "线性渐变",
+        "径向渐变"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "两种或更多颜色之间按空间位置连续变化，可由方向与颜色停靠点控制。"
+    },
+    {
+      "id": "responsive-design",
+      "en": "Responsive Design",
+      "zh": "响应式设计",
+      "category": "前端设计与实现范式",
+      "aliases": [
+        "responsive layout",
+        "RWD"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "根据视口与设备能力调整排版、尺寸和交互，使同一内容在不同环境可使用。"
+    },
+    {
+      "id": "progressive-disclosure",
+      "en": "Progressive Disclosure",
+      "zh": "渐进式披露",
+      "category": "交互设计模式",
+      "aliases": [
+        "progressive reveal",
+        "逐步披露"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "默认展示主要功能和信息，需要时再揭示低频或高级细节。"
+    },
+    {
+      "id": "design-tokens",
+      "en": "Design Tokens",
+      "zh": "设计令牌／设计变量",
+      "category": "工程化设计方法",
+      "aliases": [
+        "design token",
+        "semantic token"
+      ],
+      "volume": "Vol.001",
+      "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
+      "summary": "将可复用设计决策（如颜色、间距、圆角、字重）用命名值记录，便于跨组件和主题统一。"
+    }
+  ]
+}
