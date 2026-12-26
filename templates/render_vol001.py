@@ -167,3 +167,28 @@ for p in P.glob('*.png'):
     im=Image.open(p);im.load();assert im.size==(1440,2560) and im.format=='PNG'
     print(p.name,im.size,p.stat().st_size)
 
+
+# Worked example for the second edition
+im,d=header('同一个数，能用吗？','CASE  /  01','任务 A17   /   结果页改版练习   /   虚构数据')
+for k,y in enumerate([400,1250]):
+    txt(d,72,y,['A    只看到了数值','B    数值与可信度一起读'][k],54,INK,True)
+    panel(d,72,y+105,1296,580)
+    txt(d,130,y+166,'A17     /     阻力系数 Cd',45,MUTED,True)
+    txt(d,130,y+265,'0.310',126,INK,True)
+    if k:
+        rect(d,(680,y+275,1280,y+415),'#FDE8DB',r=18)
+        txt(d,722,y+312,'未收敛 · 暂定值',61,RED,True)
+    else:
+        txt(d,710,y+310,'计算已结束',56,TEAL,True)
+    hline(d,130,y+465,1160)
+    txt(d,130,y+520,'来流速度   30 m/s',46,INK)
+    if k:
+        rect(d,(780,y+505,1280,y+618),TEAL,r=14)
+        txt(d,875,y+535,'查看残差记录',50,WHITE,True)
+    else:
+        txt(d,780,y+520,'更多信息',46,MUTED)
+    txt(d,75,y+732,['风险    进程结束容易被误读为结果可用。','改法    先说明状态，再给出核查入口。'][k],45,TEAL,True)
+rect(d,(72,2110,1368,2370),INK,r=20)
+txt(d,125,2160,'换成模型评测页，应该把什么放在分数旁？',48,WHITE,True)
+txt(d,125,2260,'想想测试集、样本数和评测是否完整。',43,PALE)
+im.save(P/'case.png',optimize=True)

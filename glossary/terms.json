@@ -11,7 +11,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "利用大小、字重、颜色、位置与分组引导视线，使首要信息先被识别。"
+      "summary": "利用大小、字重、颜色、位置与分组引导视线，使首要信息先被识别。",
+      "anchor": "visual-hierarchy"
     },
     {
       "id": "negative-space",
@@ -25,7 +26,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "元素周围与之间有意保留的空间；不要求白色，是版面结构的一部分。"
+      "summary": "元素周围与之间有意保留的空间；不要求白色，是版面结构的一部分。",
+      "anchor": "negative-space"
     },
     {
       "id": "modular-grid",
@@ -38,7 +40,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "由重复行、列和间隔构成的对齐体系，多个模块可跨格组合。"
+      "summary": "由重复行、列和间隔构成的对齐体系，多个模块可跨格组合。",
+      "anchor": "modular-grid"
     },
     {
       "id": "contrast",
@@ -51,7 +54,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "通过色彩、亮度、尺寸、形状等差异区分元素；文本亮度对比度可量化。"
+      "summary": "通过色彩、亮度、尺寸、形状等差异区分元素；文本亮度对比度可量化。",
+      "anchor": "contrast"
     },
     {
       "id": "minimalism",
@@ -64,7 +68,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "通过取舍保留任务必需内容、限制装饰和视觉噪声，强调清晰与秩序。"
+      "summary": "通过取舍保留任务必需内容、限制装饰和视觉噪声，强调清晰与秩序。",
+      "anchor": "minimalism"
     },
     {
       "id": "flat-design",
@@ -77,7 +82,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "减少拟物、纹理、强高光和立体效果，更多使用纯色、清晰几何与文字。"
+      "summary": "减少拟物、纹理、强高光和立体效果，更多使用纯色、清晰几何与文字。",
+      "anchor": "flat-design"
     },
     {
       "id": "gradient",
@@ -92,7 +98,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "两种或更多颜色之间按空间位置连续变化，可由方向与颜色停靠点控制。"
+      "summary": "两种或更多颜色之间按空间位置连续变化，可由方向与颜色停靠点控制。",
+      "anchor": "gradient"
     },
     {
       "id": "responsive-design",
@@ -105,7 +112,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "根据视口与设备能力调整排版、尺寸和交互，使同一内容在不同环境可使用。"
+      "summary": "根据视口与设备能力调整排版、尺寸和交互，使同一内容在不同环境可使用。",
+      "anchor": "responsive-design"
     },
     {
       "id": "progressive-disclosure",
@@ -118,7 +126,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "默认展示主要功能和信息，需要时再揭示低频或高级细节。"
+      "summary": "默认展示主要功能和信息，需要时再揭示低频或高级细节。",
+      "anchor": "progressive-disclosure"
     },
     {
       "id": "design-tokens",
@@ -131,7 +140,8 @@
       ],
       "volume": "Vol.001",
       "path": "lessons/2026/Vol.001_UI-UX/lesson.md",
-      "summary": "将可复用设计决策（如颜色、间距、圆角、字重）用命名值记录，便于跨组件和主题统一。"
+      "summary": "将可复用设计决策（如颜色、间距、圆角、字重）用命名值记录，便于跨组件和主题统一。",
+      "anchor": "design-tokens"
     }
   ]
 }
